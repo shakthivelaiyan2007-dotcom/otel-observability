@@ -56,4 +56,4 @@ docker compose down
 
 ## Demo
 - Recorded demo: <https://drive.google.com/file/d/1UJy15zZmvrwtd7lI61Tki_t0y9rCvERD/view?usp=drivesdk>
-- GitHub repo: <ADD LINK>
+- GitHub repo: <https://github.com/shakthivelaiyan2007-dotcom/otel-observability>
