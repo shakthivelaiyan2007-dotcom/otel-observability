@@ -55,5 +55,5 @@ docker compose down
 ```
 
 ## Demo
-- Recorded demo: <ADD LINK>
+- Recorded demo: <https://drive.google.com/file/d/1UJy15zZmvrwtd7lI61Tki_t0y9rCvERD/view?usp=drivesdk>
 - GitHub repo: <ADD LINK>
